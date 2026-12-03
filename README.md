@@ -2,6 +2,10 @@
 
 # Laravel Rust Telegram Logger
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-telegram-logger?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-telegram-logger?style=flat-square)](LICENSE.md)
+
 Send [Laravel for Rust](https://laravel.com/rust) logs to a Telegram chat through a bot. A `tracing` layer with error grouping, deduplication (plus a "repeated N×" summary), rate limiting, redaction, per-level chats and forum topics, mentions, silent levels and background delivery with 429/5xx retries.
 
 Rust port of [jeffersongoncalves/laravel-telegram-logger](https://github.com/jeffersongoncalves/laravel-telegram-logger).
