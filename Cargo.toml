@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-telegram-logger"
+name = "jeffersongoncalves-laravel-rust-telegram-logger"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,6 +8,9 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-telegram-logger"
 keywords = ["laravel", "telegram", "logging", "tracing", "monitoring"]
 categories = ["development-tools::debugging"]
+
+[lib]
+name = "laravel_rust_telegram_logger"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
