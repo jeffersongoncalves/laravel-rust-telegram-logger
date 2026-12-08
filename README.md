@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-telegram-logger](https://github.com/jef
 
 ```toml
 [dependencies]
-laravel-rust-telegram-logger = { git = "https://github.com/jeffersongoncalves/laravel-rust-telegram-logger" }
+laravel-rust-telegram-logger = "0.2"
 ```
 
 ```rust
