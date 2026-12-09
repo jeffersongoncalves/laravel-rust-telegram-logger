@@ -1262,6 +1262,19 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-laravel-rust-telegram-logger"
+version = "0.2.0"
+dependencies = [
+ "laravel-rust",
+ "regex",
+ "reqwest",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
 name = "jiff"
 version = "0.2.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1901,19 +1914,6 @@ dependencies = [
  "shlex",
  "tokio",
  "tracing",
-]
-
-[[package]]
-name = "laravel-rust-telegram-logger"
-version = "0.2.0"
-dependencies = [
- "laravel-rust",
- "regex",
- "reqwest",
- "serde_json",
- "tokio",
- "tracing",
- "tracing-subscriber",
 ]
 
 [[package]]
